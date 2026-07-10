@@ -1,227 +1,191 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Academics | Mamta Saraswati Balika Vidya Mandir</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academics - Mamta Saraswati Balika Vidya Mandir</title>
+  <meta name="description" content="Explore our academic programs from Pre Primary to Senior Secondary, smart classes, laboratories, and library.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/animation.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
+  <div id="preloader"><div class="loader"></div></div>
 
-    <!-- Header -->
-    <header>
-        <div class="logo">
-            <h1>Mamta Saraswati Balika Vidya Mandir</h1>
-        </div>
-
-        <div class="menu-toggle" id="menu-toggle">
-            ☰
-        </div>
-
-        <nav id="navbar">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="academics.html" class="active">Academics</a></li>
-                <li><a href="infrastructure.html">Infrastructure</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <!-- <div class="logo"><a href="index.html"><i class="fas fa-school"></i> Mamta Saraswati Balika Vidya Mandir</a></div> -->
+      <div class="logo">
+          <a href="index.html">
+             <img src="assets/images/logo.jpeg" alt="School Logo" height="10px" width="20px">
+             <span>Mamta Saraswati Balika Vidya Mandir</span>
+         </a>
+      </div>
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="dropdown">
+            <a href="academics.html" class="active">Academics <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#preprimary">Pre Primary</a></li>
+              <li><a href="#primary">Primary</a></li>
+              <li><a href="#middle">Middle</a></li>
+              <li><a href="#high">High School</a></li>
+              <li><a href="#senior">Senior Secondary</a></li>
             </ul>
-        </nav>
-    </header>
+          </li>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+    </div>
+  </header>
 
-    <!-- Banner -->
-    <section class="page-banner">
-        <h2>Academics</h2>
-        <p>Building Strong Foundations for a Bright Future</p>
-    </section>
+  <!-- Page Banner -->
+  <section class="page-banner" style="background: linear-gradient(135deg, #0F4C81, #1565C0); color: white; padding: 80px 0; text-align: center;">
+    <div class="container">
+      <h1>Academics</h1>
+      <p>Excellence in Education Through Innovative Learning</p>
+    </div>
+  </section>
 
-    <!-- Introduction -->
-    <section>
-        <div class="container">
-            <h2>Academic Excellence</h2>
-
-            <p style="text-align:center;">
-                At Mamta Saraswati Balika Vidya Mandir, we provide a well-structured
-                academic curriculum that focuses on knowledge, creativity,
-                critical thinking, and character development. Our experienced
-                faculty members ensure that every student receives quality
-                education and personalized attention.
-            </p>
+  <!-- Academic Levels -->
+  <section class="academic-levels section-padding reveal">
+    <div class="container">
+      <span class="section-tag">Our Programs</span>
+      <h2>Academic Levels</h2>
+      <p class="section-sub">Comprehensive curriculum designed for holistic development.</p>
+      
+      <div id="preprimary" class="academic-card">
+        <div class="card-icon"><i class="fas fa-child"></i></div>
+        <div class="card-content">
+          <h3>Pre Primary</h3>
+          <p>Play-based learning focusing on social, emotional, and cognitive development. Activities include storytelling, art, music, and basic numeracy and literacy skills.</p>
+          <ul>
+            <li><i class="fas fa-check-circle"></i> Age Group: 3-5 years</li>
+            <li><i class="fas fa-check-circle"></i> Play-based Curriculum</li>
+            <li><i class="fas fa-check-circle"></i> Focus on Social Skills</li>
+          </ul>
         </div>
-    </section>
+      </div>
 
-    <!-- Academic Programs -->
-    <section>
-        <div class="container">
-            <h2>Classes Offered</h2>
-
-            <div class="academic-grid">
-
-                <div class="academic-box">
-                    <h3>Primary Section</h3>
-                    <p>
-                        Nursery to Class V with activity-based learning,
-                        language development, and foundational education.
-                    </p>
-                </div>
-
-                <div class="academic-box">
-                    <h3>Middle Section</h3>
-                    <p>
-                        Classes VI to VIII focusing on conceptual learning,
-                        practical activities, and skill development.
-                    </p>
-                </div>
-
-                <div class="academic-box">
-                    <h3>Secondary Section</h3>
-                    <p>
-                        Classes IX to X with emphasis on board preparation,
-                        analytical thinking, and academic excellence.
-                    </p>
-                </div>
-
-                <div class="academic-box">
-                    <h3>Senior Secondary</h3>
-                    <p>
-                        Classes XI and XII offering Science, Commerce,
-                        and Humanities streams for career development.
-                    </p>
-                </div>
-
-            </div>
+      <div id="primary" class="academic-card">
+        <div class="card-icon"><i class="fas fa-user-graduate"></i></div>
+        <div class="card-content">
+          <h3>Primary (Grades 1-5)</h3>
+          <p>Building a strong foundation in core subjects like Mathematics, Science, Language Arts, and Social Studies, with emphasis on conceptual understanding.</p>
+          <ul>
+            <li><i class="fas fa-check-circle"></i> Age Group: 6-10 years</li>
+            <li><i class="fas fa-check-circle"></i> Strong Academic Foundation</li>
+            <li><i class="fas fa-check-circle"></i> Activity-based Learning</li>
+          </ul>
         </div>
-    </section>
+      </div>
 
-    <!-- Subjects -->
-    <section>
-        <div class="container">
-            <h2>Subjects We Offer</h2>
-
-            <div class="academic-grid">
-
-                <div class="academic-box">
-                    <h3>Languages</h3>
-                    <p>
-                        English, Hindi, Sanskrit
-                    </p>
-                </div>
-
-                <div class="academic-box">
-                    <h3>Science</h3>
-                    <p>
-                        Physics, Chemistry, Biology, Environmental Science
-                    </p>
-                </div>
-
-                <div class="academic-box">
-                    <h3>Mathematics</h3>
-                    <p>
-                        Logical reasoning, arithmetic, algebra,
-                        geometry, and advanced mathematics.
-                    </p>
-                </div>
-
-                <div class="academic-box">
-                    <h3>Computer Education</h3>
-                    <p>
-                        Computer fundamentals, programming basics,
-                        digital literacy, and technology skills.
-                    </p>
-                </div>
-
-            </div>
+      <div id="middle" class="academic-card">
+        <div class="card-icon"><i class="fas fa-users"></i></div>
+        <div class="card-content">
+          <h3>Middle (Grades 6-8)</h3>
+          <p>Transition to more specialized subjects, including Advanced Mathematics, Science, Social Studies, and introduction to computer science and languages.</p>
+          <ul>
+            <li><i class="fas fa-check-circle"></i> Age Group: 11-13 years</li>
+            <li><i class="fas fa-check-circle"></i> Subject Specialization</li>
+            <li><i class="fas fa-check-circle"></i> Skill Development</li>
+          </ul>
         </div>
-    </section>
+      </div>
 
-    <!-- Teaching Methodology -->
-    <section>
-        <div class="container">
-            <h2>Teaching Methodology</h2>
-
-            <div class="academic-grid">
-
-                <div class="academic-box">
-                    <h3>Smart Learning</h3>
-                    <p>
-                        Interactive and technology-enabled teaching methods.
-                    </p>
-                </div>
-
-                <div class="academic-box">
-                    <h3>Practical Learning</h3>
-                    <p>
-                        Hands-on activities, experiments, and project-based learning.
-                    </p>
-                </div>
-
-                <div class="academic-box">
-                    <h3>Regular Assessments</h3>
-                    <p>
-                        Continuous evaluation through tests, assignments,
-                        and classroom participation.
-                    </p>
-                </div>
-
-                <div class="academic-box">
-                    <h3>Individual Attention</h3>
-                    <p>
-                        Personalized guidance to support every student's growth.
-                    </p>
-                </div>
-
-            </div>
+      <div id="high" class="academic-card">
+        <div class="card-icon"><i class="fas fa-school"></i></div>
+        <div class="card-content">
+          <h3>High School (Grades 9-10)</h3>
+          <p>Preparation for board examinations with in-depth study of core subjects, career counseling, and co-curricular activities for overall development.</p>
+          <ul>
+            <li><i class="fas fa-check-circle"></i> Age Group: 14-15 years</li>
+            <li><i class="fas fa-check-circle"></i> Board Exam Preparation</li>
+            <li><i class="fas fa-check-circle"></i> Career Guidance</li>
+          </ul>
         </div>
-    </section>
+      </div>
 
-    <!-- Co-Curricular Activities -->
-    <section>
-        <div class="container">
-            <h2>Co-Curricular Activities</h2>
+      <!-- <div id="senior" class="academic-card">
+        <div class="card-icon"><i class="fas fa-university"></i></div>
+        <div class="card-content">
+          <h3>Senior Secondary (Grades 11-12)</h3>
+          <p>Specialized streams in Science, Commerce, and Humanities, with focus on higher education preparation, competitive exams, and career pathways.</p>
+          <ul>
+            <li><i class="fas fa-check-circle"></i> Age Group: 16-17 years</li>
+            <li><i class="fas fa-check-circle"></i> Stream Specialization</li>
+            <li><i class="fas fa-check-circle"></i> Higher Education Preparation</li>
+          </ul>
+        </div> -->
+      </div>
+    </div>
+  </section>
 
-            <div class="academic-grid">
-
-                <div class="academic-box">
-                    <h3>Sports</h3>
-                    <p>
-                        Physical fitness, team spirit, and healthy competition.
-                    </p>
-                </div>
-
-                <div class="academic-box">
-                    <h3>Cultural Activities</h3>
-                    <p>
-                        Dance, music, drama, and art competitions.
-                    </p>
-                </div>
-
-                <div class="academic-box">
-                    <h3>Debates & Seminars</h3>
-                    <p>
-                        Enhancing communication and leadership skills.
-                    </p>
-                </div>
-
-                <div class="academic-box">
-                    <h3>Science Exhibitions</h3>
-                    <p>
-                        Encouraging innovation, creativity, and practical knowledge.
-                    </p>
-                </div>
-
-            </div>
+  <!-- Smart Classes & Labs -->
+  <section class="smart-classes section-padding bg-light reveal">
+    <div class="container">
+      <span class="section-tag">Innovation</span>
+      <h2>Smart Classes & Laboratories</h2>
+      <p class="section-sub">Technology-enabled learning spaces for enhanced education.</p>
+      <div class="grid-3">
+        <div class="card">
+          <i class="fas fa-chalkboard-teacher"></i>
+          <h3>Smart Classes</h3>
+          <p>Interactive whiteboards, digital projectors, and audio-visual aids for engaging and effective learning experiences.</p>
         </div>
-    </section>
+        <div class="card">
+          <i class="fas fa-flask"></i>
+          <h3>Science Laboratories</h3>
+          <p>Well-equipped Physics, Chemistry, and Biology labs for hands-on experiments and practical learning.</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-laptop"></i>
+          <h3>Computer Lab</h3>
+          <p>Modern computer lab with internet access, software applications, and coding environments for digital literacy.</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-book-open"></i>
+          <h3>Library</h3>
+          <p>Extensive collection of textbooks, reference books, fiction, and digital resources for research and reading.</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-language"></i>
+          <h3>Language Lab</h3>
+          <p>Dedicated lab for improving communication skills through listening, speaking, reading, and writing exercises.</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-microscope"></i>
+          <h3>Research Lab</h3>
+          <p>Advanced research facilities for senior students to explore and innovate in various scientific fields.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>
-            © 2026 Mamta Saraswati Balika Vidya Mandir | All Rights Reserved
-        </p>
-    </footer>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container grid-4">
+      <div><h4>Quick Links</h4><ul><li><a href="about.html">About</a></li><li><a href="academics.html">Academics</a></li><li><a href="admission.html">Admission</a></li></ul></div>
+      <div><h4>Important Links</h4><ul><li><a href="facilities.html">Facilities</a></li><li><a href="events.html">Events</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Contact Details</h4><p><i class="fas fa-map-marker-alt"></i>Saraswati Vihar,Patel Nagar,Lucknow</p><p><i class="fas fa-phone"></i> +91 98765 43210</p><p><i class="fas fa-envelope"></i> info@mamtaschool.edu</p></div>
+      <div><h4>Newsletter</h4><form id="newsletterForm"><input type="email" placeholder="Your Email" required><button type="submit" class="btn btn-primary">Subscribe</button></form></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 Mamta Saraswati Balika Vidya Mandir. All Rights Reserved.</p>
+    <p>Designed by DPS Techonologies</p></div>
+  </footer>
 
-    <script src="js/script.js"></script>
+  <button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
 
+  <script src="js/script.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/animation.js"></script>
 </body>
+</html>

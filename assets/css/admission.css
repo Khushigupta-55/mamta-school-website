@@ -1,0 +1,553 @@
+/* ============================================
+   Admission Page Specific Styles
+   ============================================ */
+
+/* ============================================
+   Admission Process Steps
+   ============================================ */
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.step-card {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.step-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+
+.step-number {
+  width: 45px;
+  height: 45px;
+  background: var(--primary);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.3rem;
+  margin: 0 auto 1rem auto;
+  transition: all 0.3s ease;
+}
+
+.step-card:hover .step-number {
+  background: var(--accent);
+  transform: scale(1.1);
+}
+
+.step-card i {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 0.8rem;
+  display: block;
+}
+
+.step-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.step-card p {
+  font-size: 0.95rem;
+  color: var(--gray);
+  margin-bottom: 0;
+}
+
+/* ============================================
+   Eligibility & Documents
+   ============================================ */
+.doc-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0 0;
+}
+
+.doc-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.8rem;
+  font-size: 0.95rem;
+}
+
+.doc-list li i {
+  color: var(--accent);
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+/* ============================================
+   Fee Structure Table
+   ============================================ */
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.fee-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.fee-table thead {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.fee-table th {
+  padding: 1rem 1.2rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.fee-table td {
+  padding: 0.9rem 1.2rem;
+  border-bottom: 1px solid var(--light-gray);
+  font-size: 0.95rem;
+}
+
+.fee-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.fee-table tbody tr:hover td {
+  background: var(--light-bg);
+}
+
+/* ============================================
+   FAQ Section
+   ============================================ */
+.faq-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background: var(--white);
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  user-select: none;
+}
+
+.faq-question:hover {
+  background: var(--light-bg);
+}
+
+.faq-question h4 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--dark-text);
+  flex: 1;
+  padding-right: 1rem;
+}
+
+.faq-question i {
+  font-size: 1.2rem;
+  color: var(--primary);
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.faq-question i.fa-minus {
+  transform: rotate(0deg);
+}
+
+.faq-answer {
+  display: none;
+  padding: 0 1.5rem 1.5rem 1.5rem;
+  color: var(--gray);
+}
+
+.faq-answer p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.faq-answer.show {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+
+/* ============================================
+   Admission Form
+   ============================================ */
+.admission-form {
+  background: var(--white);
+  padding: 2.5rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.form-grid .full-width {
+  grid-column: 1 / -1;
+}
+
+.admission-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+  color: var(--dark-text);
+}
+
+.admission-form input,
+.admission-form select,
+.admission-form textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 2px solid var(--light-gray);
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  background: var(--white);
+  color: var(--dark-text);
+}
+
+.admission-form input:focus,
+.admission-form select:focus,
+.admission-form textarea:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.1);
+}
+
+.admission-form input:invalid:not(:placeholder-shown),
+.admission-form select:invalid:not(:placeholder-shown) {
+  border-color: #dc3545;
+}
+
+.admission-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.admission-form .btn {
+  width: 100%;
+  padding: 0.9rem;
+  font-size: 1.05rem;
+}
+
+/* ============================================
+   Responsive - Admission Page
+   ============================================ */
+@media screen and (max-width: 1024px) {
+  .process-steps {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .process-steps {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .step-card {
+    padding: 1.5rem;
+  }
+
+  .step-card i {
+    font-size: 2rem;
+  }
+
+  .step-number {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1rem;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .admission-form {
+    padding: 1.5rem;
+  }
+
+  .fee-table th,
+  .fee-table td {
+    padding: 0.7rem 0.8rem;
+    font-size: 0.85rem;
+  }
+
+  .faq-question {
+    padding: 1rem 1.2rem;
+  }
+
+  .faq-question h4 {
+    font-size: 0.95rem;
+  }
+
+  .faq-answer {
+    padding: 0 1.2rem 1.2rem 1.2rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .process-steps {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .step-card {
+    padding: 1.2rem;
+  }
+
+  .step-card i {
+    font-size: 1.8rem;
+  }
+
+  .step-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .step-card p {
+    font-size: 0.9rem;
+  }
+
+  .admission-form {
+    padding: 1rem;
+  }
+
+  .admission-form input,
+  .admission-form select,
+  .admission-form textarea {
+    padding: 0.6rem 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  .fee-table th,
+  .fee-table td {
+    padding: 0.5rem 0.6rem;
+    font-size: 0.75rem;
+  }
+
+  .fee-table th {
+    font-size: 0.8rem;
+  }
+
+  .faq-question {
+    padding: 0.8rem 1rem;
+  }
+
+  .faq-question h4 {
+    font-size: 0.9rem;
+  }
+
+  .faq-answer {
+    padding: 0 1rem 1rem 1rem;
+  }
+
+  .faq-answer p {
+    font-size: 0.9rem;
+  }
+
+  .doc-list li {
+    font-size: 0.9rem;
+  }
+}
+
+/* ============================================
+   Animation - Admission Page
+   ============================================ */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.step-card {
+  transition: all 0.3s ease;
+}
+
+/* ============================================
+   Accessibility - Admission Page
+   ============================================ */
+.faq-question:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: -2px;
+}
+
+.admission-form input:focus-visible,
+.admission-form select:focus-visible,
+.admission-form textarea:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* ============================================
+   Print Styles - Admission Page
+   ============================================ */
+@media print {
+  .process-steps .step-card {
+    break-inside: avoid;
+    box-shadow: none !important;
+    border: 1px solid #ddd;
+  }
+
+  .fee-table {
+    box-shadow: none !important;
+  }
+
+  .fee-table thead {
+    background: #333 !important;
+  }
+
+  .faq-item {
+    break-inside: avoid;
+    box-shadow: none !important;
+    border: 1px solid #ddd;
+  }
+
+  .admission-form {
+    box-shadow: none !important;
+    border: 1px solid #ddd;
+  }
+
+  .admission-form .btn {
+    display: none;
+  }
+}
+
+/* ============================================
+   Dark Mode Support - Admission Page
+   ============================================ */
+@media (prefers-color-scheme: dark) {
+  .step-card {
+    background: #1a1a2e;
+  }
+
+  .step-card h3 {
+    color: var(--white);
+  }
+
+  .step-card p {
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  .fee-table {
+    background: #1a1a2e;
+  }
+
+  .fee-table td {
+    border-bottom-color: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .fee-table tbody tr:hover td {
+    background: rgba(255, 255, 255, 0.03);
+  }
+
+  .faq-item {
+    background: #1a1a2e;
+  }
+
+  .faq-question h4 {
+    color: var(--white);
+  }
+
+  .faq-question:hover {
+    background: rgba(255, 255, 255, 0.03);
+  }
+
+  .faq-answer {
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  .admission-form {
+    background: #1a1a2e;
+  }
+
+  .admission-form label {
+    color: var(--white);
+  }
+
+  .admission-form input,
+  .admission-form select,
+  .admission-form textarea {
+    background: #0a0a1a;
+    border-color: rgba(255, 255, 255, 0.1);
+    color: var(--white);
+  }
+
+  .admission-form input:focus,
+  .admission-form select:focus,
+  .admission-form textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.3);
+  }
+
+  .doc-list li {
+    color: rgba(255, 255, 255, 0.85);
+  }
+}
+
+/* logo */
+.logo a{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+    border-radius: 25px;
+}
+
+.logo span{
+    color:#0F4C81;
+    font-size:22px;
+    font-weight:700;
+    line-height:1.2;
+} 

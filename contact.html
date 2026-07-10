@@ -1,140 +1,168 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us | Mamta Saraswati Balika Vidya Mandir</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Mamta Saraswati Balika Vidya Mandir</title>
+  <meta name="description" content="Contact Mamta Saraswati Balika Vidya Mandir for admission, queries, and feedback. Address, phone, email, and social media links.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/animation.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
+  <div id="preloader"><div class="loader"></div></div>
 
-    <!-- Header -->
-    <header>
-        <div class="logo">
-            <h1>Mamta Saraswati Balika Vidya Mandir</h1>
-        </div>
-
-        <div class="menu-toggle" id="menu-toggle">
-            ☰
-        </div>
-
-        <nav id="navbar">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="academics.html">Academics</a></li>
-                <li><a href="infrastructure.html">Infrastructure</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="contact.html" class="active">Contact Us</a></li>
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <!-- <div class="logo"><a href="index.html"><i class="fas fa-school"></i> Mamta Saraswati Balika Vidya Mandir</a></div> -->
+      <div class="logo">
+          <a href="index.html">
+             <img src="assets/images/logo.jpeg" alt="School Logo" height="10px" width="20px">
+             <span>Mamta Saraswati Balika Vidya Mandir</span>
+         </a>
+      </div>
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="dropdown">
+            <a href="academics.html">Academics <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="academics.html#preprimary">Pre Primary</a></li>
+              <li><a href="academics.html#primary">Primary</a></li>
+              <li><a href="academics.html#middle">Middle</a></li>
+              <li><a href="academics.html#high">High School</a></li>
+              <li><a href="academics.html#senior">Senior Secondary</a></li>
             </ul>
-        </nav>
-    </header>
+          </li>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+    </div>
+  </header>
 
-    <!-- Page Banner -->
-    <section class="page-banner">
-        <h2>Contact Us</h2>
-        <p>We would love to hear from you</p>
-    </section>
+  <!-- Page Banner -->
+  <section class="page-banner" style="background: linear-gradient(135deg, #0F4C81, #1565C0); color: white; padding: 80px 0; text-align: center;">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>We'd Love to Hear From You</p>
+    </div>
+  </section>
 
-    <!-- Contact Section -->
-    <section>
-        <div class="container">
+  <!-- Contact Information -->
+  <section class="contact-info section-padding reveal">
+    <div class="container">
+      <div class="grid-3">
+        <div class="contact-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <h3>Address</h3>
+          <p>Saraswati Vihar,Patel Nagar<br>Lucknow - 123456</p>
+        </div>
+        <div class="contact-card">
+          <i class="fas fa-phone-alt"></i>
+          <h3>Phone</h3>
+          <p>+91 98765 43210<br>+91 98765 43211</p>
+        </div>
+        <div class="contact-card">
+          <i class="fas fa-envelope"></i>
+          <h3>Email</h3>
+          <p>info@mamtaschool.edu<br>admissions@mamtaschool.edu</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-            <div class="contact-wrapper">
-
-                <!-- Contact Information -->
-                <div class="contact-info">
-                    <h2>Get In Touch</h2>
-
-                    <p><strong>🏫 School Name:</strong><br>
-                    Mamta Saraswati Balika Vidya Mandir</p>
-
-                    <p><strong>📍 Address:</strong><br>
-                    Kanpur, Uttar Pradesh, India</p>
-
-                    <p><strong>📞 Phone:</strong><br>
-                    +91 98765 43210</p>
-
-                    <p><strong>✉️ Email:</strong><br>
-                    info@msbvm.edu.in</p>
-
-                    <p><strong>🕒 Office Hours:</strong><br>
-                    Monday - Saturday<br>
-                    8:00 AM - 4:00 PM</p>
-                </div>
-
-                <!-- Contact Form -->
-                <div class="contact-form">
-                    <h2>Send a Message</h2>
-
-                    <form id="contactForm">
-
-                        <input
-                            type="text"
-                            name="name"
-                            placeholder="Enter Your Name"
-                            required
-                        >
-
-                        <input
-                            type="email"
-                            name="email"
-                            placeholder="Enter Your Email"
-                            required
-                        >
-
-                        <input
-                            type="tel"
-                            name="phone"
-                            placeholder="Enter Your Phone Number"
-                        >
-
-                        <textarea
-                            name="message"
-                            rows="6"
-                            placeholder="Write Your Message"
-                            required
-                        ></textarea>
-
-                        <button type="submit">
-                            Send Message
-                        </button>
-
-                    </form>
-                </div>
-
+  <!-- Contact Form & Google Map -->
+  <section class="contact-form-map section-padding bg-light reveal">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <span class="section-tag">Get in Touch</span>
+          <h2>Send Us a Message</h2>
+          <form id="contactForm" class="contact-form">
+            <div>
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" placeholder="Enter your full name" required>
             </div>
-
+            <div>
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+            <div>
+              <label for="subject">Subject *</label>
+              <input type="text" id="subject" placeholder="Enter subject" required>
+            </div>
+            <div>
+              <label for="message">Message *</label>
+              <textarea id="message" rows="5" placeholder="Write your message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
         </div>
-    </section>
-
-    <!-- Google Map -->
-    <section>
-        <div class="container">
-
-            <h2>Our Location</h2>
-
-            <iframe
-                src="https://www.google.com/maps/embed?pb="
-                width="100%"
-                height="400"
-                style="border:0; border-radius:10px;"
-                allowfullscreen=""
-                loading="lazy">
+        <div>
+          <span class="section-tag">Find Us</span>
+          <h2>Our Location</h2>
+          <div class="map-placeholder">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.7594276280047!2d81.01056919999999!3d26.8793834!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399be38edcb9f247%3A0x14df115026ab04be!2sMamta%20sarasawati%20balika%20Vidya%20mandir!5e0!3m2!1sen!2sin!4v1783674406741!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+              width="100%" 
+              height="450" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy">
             </iframe>
-
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>
-            © 2026 Mamta Saraswati Balika Vidya Mandir |
-            All Rights Reserved
-        </p>
-    </footer>
+  <!-- Social Media -->
+  <section class="social-media section-padding reveal">
+    <div class="container">
+      <span class="section-tag">Connect With Us</span>
+      <h2>Follow Us on Social Media</h2>
+      <div class="social-icons">
+        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </section>
 
-    <script src="js/script.js"></script>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container grid-4">
+      <div><h4>Quick Links</h4><ul><li><a href="about.html">About</a></li><li><a href="academics.html">Academics</a></li><li><a href="admission.html">Admission</a></li></ul></div>
+      <div><h4>Important Links</h4><ul><li><a href="facilities.html">Facilities</a></li><li><a href="events.html">Events</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Contact Details</h4><p><i class="fas fa-map-marker-alt"></i>Saraswati Vihar,Patel Nagar,Lucknow</p><p><i class="fas fa-phone"></i> +91 98765 43210</p><p><i class="fas fa-envelope"></i> info@mamtaschool.edu</p></div>
+      <div><h4>Newsletter</h4><form id="newsletterForm"><input type="email" placeholder="Your Email" required><button type="submit" class="btn btn-primary">Subscribe</button></form></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 Mamta Saraswati Balika Vidya Mandir. All Rights Reserved.</p>
+    <p>Designed by DPS Techonologies</p></div>
+  </footer>
 
+  <button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+  <script>
+    // Contact Form Submit (Frontend Only)
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for your message! We will get back to you soon.');
+      this.reset();
+    });
+  </script>
+
+  <script src="js/script.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/animation.js"></script>
 </body>
+</html>

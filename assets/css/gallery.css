@@ -1,0 +1,506 @@
+/* ============================================
+   Gallery Page Specific Styles
+   ============================================ */
+
+/* ============================================
+   Filter Buttons
+   ============================================ */
+.filter-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.filter-btn {
+  padding: 0.6rem 1.8rem;
+  border: 2px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.filter-btn:hover {
+  background: var(--primary);
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.filter-btn.active {
+  background: var(--primary);
+  color: var(--white);
+}
+
+/* ============================================
+   Masonry Gallery Grid
+   ============================================ */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  aspect-ratio: 4/3;
+}
+
+.gallery-item:hover {
+  transform: scale(1.02);
+  box-shadow: var(--shadow-hover);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.4s ease;
+  display: block;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+.gallery-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+  padding: 2rem 1.5rem 1.5rem 1.5rem;
+  color: var(--white);
+  opacity: 0;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  text-align: center;
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+}
+
+.gallery-overlay i {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.8rem;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.gallery-item:hover .gallery-overlay i {
+  background: var(--white);
+  color: var(--primary);
+  transform: scale(1.1);
+}
+
+.gallery-overlay p {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* ============================================
+   Lightbox Popup
+   ============================================ */
+.lightbox {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.92);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  animation: fadeInLightbox 0.3s ease;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+@keyframes fadeInLightbox {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.lightbox-content {
+  max-width: 90%;
+  max-height: 80vh;
+  border-radius: var(--radius);
+  object-fit: contain;
+  box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+  animation: zoomInLightbox 0.3s ease;
+}
+
+@keyframes zoomInLightbox {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  color: var(--white);
+  font-size: 3rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+  background: none;
+  border: none;
+  line-height: 1;
+}
+
+.lightbox-close:hover {
+  transform: rotate(90deg);
+  color: var(--accent);
+}
+
+#lightboxCaption {
+  color: var(--white);
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 1.2rem;
+  font-weight: 400;
+  max-width: 600px;
+  padding: 0 1rem;
+}
+
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--white);
+  font-size: 2.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1rem 0.8rem;
+  border-radius: 8px;
+  border: none;
+  z-index: 10;
+}
+
+.lightbox-nav:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--accent);
+}
+
+.lightbox-nav.prev {
+  left: 20px;
+}
+
+.lightbox-nav.next {
+  right: 20px;
+}
+
+/* ============================================
+   Responsive - Gallery Page
+   ============================================ */
+@media screen and (max-width: 1024px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem;
+  }
+
+  .gallery-item {
+    aspect-ratio: 4/3;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .gallery-item {
+    aspect-ratio: 4/3;
+  }
+
+  .filter-buttons {
+    gap: 0.6rem;
+  }
+
+  .filter-btn {
+    padding: 0.4rem 1.2rem;
+    font-size: 0.85rem;
+  }
+
+  .gallery-overlay {
+    padding: 1.5rem 1rem 1rem 1rem;
+  }
+
+  .gallery-overlay i {
+    font-size: 1.5rem;
+    padding: 0.6rem;
+  }
+
+  .gallery-overlay p {
+    font-size: 0.85rem;
+  }
+
+  .lightbox-close {
+    top: 20px;
+    right: 20px;
+    font-size: 2.5rem;
+  }
+
+  .lightbox-content {
+    max-width: 95%;
+    max-height: 70vh;
+  }
+
+  #lightboxCaption {
+    font-size: 1rem;
+    margin-top: 1rem;
+  }
+
+  .lightbox-nav {
+    font-size: 2rem;
+    padding: 0.8rem 0.6rem;
+  }
+
+  .lightbox-nav.prev {
+    left: 10px;
+  }
+
+  .lightbox-nav.next {
+    right: 10px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .gallery-item {
+    aspect-ratio: 16/10;
+  }
+
+  .filter-btn {
+    padding: 0.3rem 1rem;
+    font-size: 0.8rem;
+  }
+
+  .filter-buttons {
+    gap: 0.5rem;
+  }
+
+  .gallery-overlay i {
+    font-size: 1.2rem;
+    padding: 0.5rem;
+  }
+
+  .gallery-overlay p {
+    font-size: 0.8rem;
+  }
+
+  .lightbox-close {
+    top: 15px;
+    right: 15px;
+    font-size: 2rem;
+  }
+
+  .lightbox-content {
+    max-width: 98%;
+    max-height: 60vh;
+  }
+
+  #lightboxCaption {
+    font-size: 0.9rem;
+    margin-top: 0.8rem;
+  }
+
+  .lightbox-nav {
+    font-size: 1.5rem;
+    padding: 0.5rem 0.4rem;
+  }
+
+  .lightbox-nav.prev {
+    left: 5px;
+  }
+
+  .lightbox-nav.next {
+    right: 5px;
+  }
+}
+
+/* ============================================
+   Accessibility - Gallery Page
+   ============================================ */
+.filter-btn:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.gallery-item:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: var(--radius);
+}
+
+.lightbox-close:focus-visible,
+.lightbox-nav:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 2px;
+}
+
+/* ============================================
+   Print Styles - Gallery Page
+   ============================================ */
+@media print {
+  .filter-buttons {
+    display: none;
+  }
+
+  .gallery-grid {
+    display: block;
+  }
+
+  .gallery-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    box-shadow: none !important;
+    border: 1px solid #ddd;
+    margin-bottom: 1rem;
+    aspect-ratio: auto;
+  }
+
+  .gallery-item img {
+    max-height: 300px;
+    width: auto;
+    margin: 0 auto;
+  }
+
+  .gallery-overlay {
+    display: none;
+  }
+
+  .lightbox {
+    display: none !important;
+  }
+}
+
+/* ============================================
+   Dark Mode Support - Gallery Page
+   ============================================ */
+@media (prefers-color-scheme: dark) {
+  .filter-btn {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .filter-btn:hover,
+  .filter-btn.active {
+    background: var(--accent);
+    color: #1a1a2e;
+  }
+
+  .gallery-item {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  }
+
+  .gallery-overlay {
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+  }
+
+  .lightbox {
+    background: rgba(0, 0, 0, 0.95);
+  }
+
+  .lightbox-nav {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .lightbox-nav:hover {
+    background: rgba(255, 255, 255, 0.15);
+  }
+}
+
+/* ============================================
+   Gallery Item Loading Animation
+   ============================================ */
+.gallery-item {
+  opacity: 0;
+  animation: galleryFadeIn 0.6s ease forwards;
+}
+
+.gallery-item:nth-child(1) { animation-delay: 0.05s; }
+.gallery-item:nth-child(2) { animation-delay: 0.1s; }
+.gallery-item:nth-child(3) { animation-delay: 0.15s; }
+.gallery-item:nth-child(4) { animation-delay: 0.2s; }
+.gallery-item:nth-child(5) { animation-delay: 0.25s; }
+.gallery-item:nth-child(6) { animation-delay: 0.3s; }
+.gallery-item:nth-child(7) { animation-delay: 0.35s; }
+.gallery-item:nth-child(8) { animation-delay: 0.4s; }
+.gallery-item:nth-child(9) { animation-delay: 0.45s; }
+.gallery-item:nth-child(10) { animation-delay: 0.5s; }
+.gallery-item:nth-child(11) { animation-delay: 0.55s; }
+.gallery-item:nth-child(12) { animation-delay: 0.6s; }
+
+@keyframes galleryFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* logo */
+.logo a{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+    border-radius: 25px;
+}
+
+.logo span{
+    color:#0F4C81;
+    font-size:22px;
+    font-weight:700;
+    line-height:1.2;
+} 

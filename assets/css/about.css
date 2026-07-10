@@ -1,0 +1,555 @@
+/* ============================================
+   About Page Specific Styles
+   ============================================ */
+
+/* ============================================
+   Page Banner (Shared across pages)
+   ============================================ */
+.page-banner {
+  padding: 80px 0;
+  text-align: center;
+  color: var(--white);
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  margin-top: 0;
+}
+
+.page-banner h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.page-banner p {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* ============================================
+   History Section (About)
+   ============================================ */
+.history-text ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+
+.history-text ul li {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+}
+
+.history-text ul li i {
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.history-image img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease;
+}
+
+.history-image img:hover {
+  transform: scale(1.02);
+}
+
+/* ============================================
+   Vision, Mission, Values (About)
+   ============================================ */
+.vision-mission .card {
+  text-align: center;
+  padding: 2.5rem 2rem;
+}
+
+.vision-mission .card i {
+  font-size: 3rem;
+  color: var(--primary);
+  margin-bottom: 1.2rem;
+}
+
+.vision-mission .card h3 {
+  margin-bottom: 0.8rem;
+}
+
+.vision-mission .card p {
+  font-size: 0.95rem;
+}
+
+/* ============================================
+   Management Section (About)
+   ============================================ */
+.management .card {
+  text-align: center;
+  padding: 2rem 1.5rem;
+}
+
+.management .card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 1rem auto;
+  border: 4px solid var(--primary);
+  transition: all 0.3s ease;
+}
+
+.management .card:hover img {
+  border-color: var(--accent);
+  transform: scale(1.05);
+}
+
+.management .card h4 {
+  margin-bottom: 0.2rem;
+  color: var(--dark-text);
+}
+
+.management .card p {
+  color: var(--primary);
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.management .card span {
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
+/* ============================================
+   Principal Message (About)
+   ============================================ */
+.principal-message .grid-2 {
+  align-items: center;
+  gap: 3rem;
+}
+
+.principal-img img {
+  width: 100%;
+  max-width: 400px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin: 0 auto;
+  display: block;
+}
+
+.principal-text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.principal-text p:first-of-type {
+  font-style: italic;
+  color: var(--dark-text);
+  font-size: 1.2rem;
+  border-left: 4px solid var(--primary);
+  padding-left: 1.5rem;
+}
+
+.principal-text h4 {
+  color: var(--primary);
+  margin-top: 1.5rem;
+  margin-bottom: 0.2rem;
+  font-size: 1.3rem;
+}
+
+.principal-text span {
+  color: var(--gray);
+  font-size: 0.95rem;
+}
+
+/* ============================================
+   Infrastructure Section (About)
+   ============================================ */
+.infrastructure .card {
+  text-align: center;
+  padding: 2rem 1.5rem;
+}
+
+.infrastructure .card i {
+  font-size: 2.8rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.infrastructure .card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.infrastructure .card p {
+  font-size: 0.95rem;
+}
+
+/* ============================================
+   Responsive - About Page
+   ============================================ */
+@media screen and (max-width: 1024px) {
+  .page-banner h1 {
+    font-size: 2.5rem;
+  }
+
+  .principal-img img {
+    height: 350px;
+  }
+
+  .history-image img {
+    height: 300px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .page-banner {
+    padding: 60px 0;
+  }
+
+  .page-banner h1 {
+    font-size: 2rem;
+  }
+
+  .page-banner p {
+    font-size: 1rem;
+  }
+
+  .principal-message .grid-2 {
+    gap: 2rem;
+  }
+
+  .principal-img img {
+    height: 300px;
+    max-width: 100%;
+  }
+
+  .principal-text p:first-of-type {
+    font-size: 1rem;
+    padding-left: 1rem;
+  }
+
+  .principal-text p {
+    font-size: 1rem;
+  }
+
+  .history-image img {
+    height: 250px;
+  }
+
+  .management .card img {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .page-banner {
+    padding: 50px 0;
+  }
+
+  .page-banner h1 {
+    font-size: 1.8rem;
+  }
+
+  .page-banner p {
+    font-size: 0.9rem;
+  }
+
+  .principal-img img {
+    height: 250px;
+  }
+
+  .principal-text p:first-of-type {
+    font-size: 0.95rem;
+    padding-left: 0.8rem;
+  }
+
+  .principal-text h4 {
+    font-size: 1.1rem;
+  }
+
+  .history-image img {
+    height: 200px;
+  }
+
+  .management .card img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .vision-mission .card {
+    padding: 1.5rem;
+  }
+
+  .infrastructure .card {
+    padding: 1.5rem;
+  }
+}
+
+/* ============================================
+   Animation - About Page
+   ============================================ */
+.management .card {
+  transition: all 0.3s ease;
+}
+
+.management .card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+
+.infrastructure .card {
+  transition: all 0.3s ease;
+}
+
+.infrastructure .card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* ============================================
+   Accessibility - About Page
+   ============================================ */
+.management .card img:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* ============================================
+   Print Styles - About Page
+   ============================================ */
+@media print {
+  .page-banner {
+    padding: 30px 0 !important;
+    background: var(--primary) !important;
+  }
+
+  .history-image img,
+  .principal-img img {
+    max-width: 300px !important;
+    height: auto !important;
+  }
+
+  .management .card {
+    break-inside: avoid;
+  }
+
+  .management .card img {
+    width: 100px !important;
+    height: 100px !important;
+  }
+}
+
+/* ============================================
+   Dark Mode Support - About Page
+   ============================================ */
+@media (prefers-color-scheme: dark) {
+  .page-banner {
+    background: linear-gradient(135deg, #0a1a2b, #0F4C81);
+  }
+
+  .management .card h4 {
+    color: var(--white);
+  }
+
+  .principal-text p:first-of-type {
+    color: var(--white);
+  }
+}
+
+/* logo */
+.logo a{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+    border-radius: 25px;
+}
+
+.logo span{
+    color:#0F4C81;
+    font-size:22px;
+    font-weight:700;
+    line-height:1.2;
+} 
+
+
+/*==============================
+Committee Section
+===============================*/
+/*==================================
+ SCHOOL MANAGEMENT
+===================================*/
+
+.sms-management-section{
+
+    width:100%;
+    padding:90px 7%;
+    background:#f8fbff;
+
+}
+
+.sms-heading{
+
+    text-align:center;
+    margin-bottom:45px;
+
+}
+
+.sms-heading span{
+
+    display:inline-block;
+    padding:8px 20px;
+    background:#dce8f5;
+    color:#0F4C81;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:1px;
+
+}
+
+.sms-heading h2{
+
+    margin:18px 0 15px;
+    font-size:42px;
+    color:#0F4C81;
+    font-weight:700;
+
+}
+
+.sms-heading p{
+
+    max-width:700px;
+    margin:auto;
+    color:#666;
+    line-height:28px;
+
+}
+
+/* Card */
+
+.sms-management-card{
+
+    max-width:1100px;
+    margin:auto;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+/* Header */
+
+.sms-table-head{
+
+    display:grid;
+    grid-template-columns:2fr 1fr;
+
+    background:#0F4C81;
+
+    color:#fff;
+
+    font-weight:bold;
+
+    font-size:19px;
+
+}
+
+.sms-table-head div{
+
+    padding:18px 25px;
+
+}
+
+/* Rows */
+
+.sms-row{
+
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    align-items:center;
+
+    transition:.3s;
+
+}
+
+.sms-row div{
+
+    padding:18px 25px;
+    border-bottom:1px solid #ececec;
+
+}
+
+.sms-row:nth-child(even){
+
+    background:#f8fbff;
+
+}
+
+.sms-row:hover{
+
+    background:#edf5ff;
+
+}
+
+.sms-row div:first-child{
+
+    font-weight:600;
+    color:#0F4C81;
+
+}
+
+.sms-row div:last-child{
+
+    color:#444;
+    font-weight:500;
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.sms-table-head{
+
+display:none;
+
+}
+
+.sms-row{
+
+grid-template-columns:1fr;
+
+}
+
+.sms-row div{
+
+padding:14px 20px;
+
+}
+
+.sms-row div:last-child{
+
+padding-top:0;
+color:#0F4C81;
+font-weight:600;
+
+}
+
+.sms-heading h2{
+
+font-size:32px;
+
+}
+
+}

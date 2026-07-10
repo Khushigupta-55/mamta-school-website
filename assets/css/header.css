@@ -1,0 +1,373 @@
+/* ============================================
+   Header & Navigation Styles
+   ============================================ */
+
+/* ============================================
+   Navbar Base
+   ============================================ */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: var(--white);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  z-index: 1000;
+  padding: 0.8rem 0;
+  transition: all 0.3s ease;
+}
+
+.navbar.sticky {
+  padding: 0.4rem 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(10px);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ============================================
+   Logo
+   ============================================ */
+.logo a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo i {
+  color: var(--accent);
+  font-size: 1.8rem;
+}
+
+.logo:hover {
+  opacity: 0.9;
+}
+
+/* ============================================
+   Navigation Menu
+   ============================================ */
+.nav-menu {
+  display: flex;
+  align-items: center;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list li {
+  position: relative;
+}
+
+.nav-list a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--dark-text);
+  padding: 0.4rem 0;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+/* Active & Hover Underline */
+.nav-list a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary);
+  transition: width 0.3s ease;
+}
+
+.nav-list a:hover::after,
+.nav-list a.active::after {
+  width: 100%;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+  color: var(--primary);
+}
+
+/* ============================================
+   Dropdown Menu
+   ============================================ */
+.dropdown {
+  position: relative;
+}
+
+.dropdown > a i {
+  font-size: 0.7rem;
+  margin-left: 0.3rem;
+  transition: transform 0.3s ease;
+}
+
+.dropdown:hover > a i {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: var(--white);
+  min-width: 220px;
+  padding: 0.8rem 0;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  z-index: 100;
+  list-style: none;
+}
+
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-menu li {
+  padding: 0;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 0.5rem 1.5rem;
+  font-weight: 400;
+  font-size: 0.95rem;
+  color: var(--dark-text);
+  transition: all 0.3s ease;
+}
+
+.dropdown-menu a::after {
+  display: none;
+}
+
+.dropdown-menu a:hover {
+  background: var(--light-bg);
+  color: var(--primary);
+  padding-left: 1.8rem;
+}
+
+/* ============================================
+   Hamburger Menu (Mobile)
+   ============================================ */
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: var(--primary);
+  transition: color 0.3s ease;
+  background: none;
+  border: none;
+  padding: 0.3rem;
+}
+
+.hamburger:hover {
+  color: var(--secondary);
+}
+
+.hamburger .fa-times {
+  display: none;
+}
+
+.hamburger.active .fa-bars {
+  display: none;
+}
+
+.hamburger.active .fa-times {
+  display: inline-block;
+}
+
+/* ============================================
+   Mobile Menu Overlay
+   ============================================ */
+.mobile-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.mobile-overlay.active {
+  display: block;
+  opacity: 1;
+}
+
+/* ============================================
+   Responsive - Tablets & Mobile
+   ============================================ */
+@media screen and (max-width: 1024px) {
+  .nav-list {
+    gap: 1.2rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    max-width: 350px;
+    height: 100vh;
+    background: var(--white);
+    padding: 2rem 1.5rem;
+    box-shadow: -5px 0 30px rgba(0, 0, 0, 0.1);
+    transition: right 0.4s ease;
+    z-index: 1000;
+    overflow-y: auto;
+  }
+
+  .nav-menu.open {
+    right: 0;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+  }
+
+  .nav-list li {
+    width: 100%;
+    border-bottom: 1px solid var(--light-gray);
+  }
+
+  .nav-list li:last-child {
+    border-bottom: none;
+  }
+
+  .nav-list a {
+    display: block;
+    padding: 0.8rem 0;
+    font-size: 1.05rem;
+  }
+
+  .nav-list a::after {
+    display: none;
+  }
+
+  /* Dropdown on Mobile */
+  .dropdown-menu {
+    position: static;
+    box-shadow: none;
+    padding: 0 0 0 1.2rem;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    display: none;
+    background: transparent;
+    border-radius: 0;
+  }
+
+  .dropdown.open .dropdown-menu {
+    display: block;
+  }
+
+  .dropdown > a i {
+    float: right;
+    margin-top: 0.6rem;
+  }
+
+  .dropdown-menu a {
+    padding: 0.5rem 0;
+    font-size: 0.95rem;
+  }
+
+  .dropdown-menu a:hover {
+    padding-left: 0.5rem;
+  }
+
+  /* Hamburger */
+  .hamburger {
+    display: block;
+    z-index: 1001;
+  }
+
+  .mobile-overlay.active {
+    display: block;
+  }
+
+  /* Logo size on mobile */
+  .logo a {
+    font-size: 1.2rem;
+  }
+
+  .logo i {
+    font-size: 1.4rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .nav-menu {
+    width: 100%;
+    max-width: 100%;
+    padding: 1.5rem 1rem;
+  }
+
+  .logo a {
+    font-size: 1rem;
+  }
+
+  .logo i {
+    font-size: 1.2rem;
+  }
+
+  .nav-list a {
+    font-size: 0.95rem;
+    padding: 0.6rem 0;
+  }
+}
+
+/* ============================================
+   Accessibility - Focus States
+   ============================================ */
+.nav-list a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.hamburger:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ============================================
+   Print Styles - Hide Header
+   ============================================ */
+@media print {
+  .navbar {
+    display: none !important;
+  }
+}

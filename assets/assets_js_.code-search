@@ -1,0 +1,59 @@
+# Query: assets/js/
+# ContextLines: 1
+
+23 results - 8 files
+
+about.html:
+  199  
+  200:   <script src="js/script.js"></script>
+  201:   <script src="js/slider.js"></script>
+  202:   <script src="js/animation.js"></script>
+  203  </body>
+
+academics.html:
+  179  
+  180:   <script src="js/script.js"></script>
+  181:   <script src="js/slider.js"></script>
+  182:   <script src="js/animation.js"></script>
+  183  </body>
+
+admission.html:
+  311  
+  312:   <script src="js/script.js"></script>
+  313:   <script src="js/slider.js"></script>
+  314:   <script src="js/animation.js"></script>
+  315  </body>
+
+contact.html:
+  156  
+  157:   <script src="js/script.js"></script>
+  158:   <script src="js/slider.js"></script>
+  159:   <script src="js/animation.js"></script>
+  160  </body>
+
+events.html:
+  194  
+  195:   <script src="js/script.js"></script>
+  196:   <script src="js/slider.js"></script>
+  197:   <script src="js/animation.js"></script>
+  198  </body>
+
+facilities.html:
+  199  
+  200:   <script src="js/script.js"></script>
+  201:   <script src="js/slider.js"></script>
+  202:   <script src="js/animation.js"></script>
+  203  </body>
+
+gallery.html:
+  173    <script src="js/script.js"></script>
+  174:   <script src="js/slider.js"></script>
+  175:   <script src="js/animation.js"></script>
+  176  </body>
+
+index.html:
+  222  
+  223:   <script src="js/script.js"></script>
+  224:   <script src="js/slider.js"></script>
+  225:   <script src="js/animation.js"></script>
+  226  </body>

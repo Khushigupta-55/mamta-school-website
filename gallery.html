@@ -1,127 +1,184 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallery | Mamta Saraswati Balika Vidya Mandir</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Mamta Saraswati Balika Vidya Mandir</title>
+  <meta name="description" content="Explore our school gallery with campus life, events, classrooms, and activities.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/animation.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
+  <div id="preloader"><div class="loader"></div></div>
 
-    <!-- Header -->
-    <header>
-        <div class="logo">
-            <h1>Mamta Saraswati Balika Vidya Mandir</h1>
-        </div>
-
-        <div class="menu-toggle" id="menu-toggle">
-            ☰
-        </div>
-
-        <nav id="navbar">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="academics.html">Academics</a></li>
-                <li><a href="infrastructure.html">Infrastructure</a></li>
-                <li><a href="gallery.html" class="active">Gallery</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <!-- <div class="logo"><a href="index.html"><i class="fas fa-school"></i> Mamta Saraswati Balika Vidya Mandir</a></div> -->
+      <div class="logo">
+          <a href="index.html">
+             <img src="assets/images/logo.jpeg" alt="School Logo" height="10px" width="20px">
+             <span>Mamta Saraswati Balika Vidya Mandir</span>
+         </a>
+      </div>
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="dropdown">
+            <a href="academics.html">Academics <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="academics.html#preprimary">Pre Primary</a></li>
+              <li><a href="academics.html#primary">Primary</a></li>
+              <li><a href="academics.html#middle">Middle</a></li>
+              <li><a href="academics.html#high">High School</a></li>
+              <li><a href="academics.html#senior">Senior Secondary</a></li>
             </ul>
-        </nav>
-    </header>
+          </li>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+    </div>
+  </header>
 
-    <!-- Page Banner -->
-    <section class="page-banner">
-        <h2>School Gallery</h2>
-        <p>Capturing Moments of Learning, Achievement & Celebration</p>
-    </section>
+  <!-- Page Banner -->
+  <section class="page-banner" style="background: linear-gradient(135deg, #0F4C81, #1565C0); color: white; padding: 80px 0; text-align: center;">
+    <div class="container">
+      <h1>Gallery</h1>
+      <p>A Glimpse of Our Vibrant Campus Life</p>
+    </div>
+  </section>
 
-    <!-- Gallery Intro -->
-    <section>
-        <div class="container">
-            <h2>Memorable Moments</h2>
+  <!-- Category Filter -->
+  <section class="gallery-filter section-padding reveal">
+    <div class="container">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="campus">Campus</button>
+        <button class="filter-btn" data-filter="events">Events</button>
+        <button class="filter-btn" data-filter="classrooms">Classrooms</button>
+        <button class="filter-btn" data-filter="activities">Activities</button>
+      </div>
+    </div>
+  </section>
 
-            <p style="text-align:center;">
-                Explore the vibrant life of Mamta Saraswati Balika Vidya Mandir
-                through our gallery. These moments showcase academic activities,
-                cultural programs, sports events, celebrations, and student achievements.
-            </p>
-        </div>
-    </section>
+  <!-- Masonry Gallery -->
+  <section class="masonry-gallery section-padding bg-light reveal">
+    <div class="container">
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Gallery items will be dynamically loaded by JavaScript -->
+      </div>
+    </div>
+  </section>
 
-    <!-- Gallery Images -->
-    <section>
-        <div class="container">
+  <!-- Lightbox Popup -->
+  <div id="lightbox" class="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img class="lightbox-content" id="lightboxImg">
+    <div id="lightboxCaption"></div>
+  </div>
 
-            <div class="gallery-grid">
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container grid-4">
+      <div><h4>Quick Links</h4><ul><li><a href="about.html">About</a></li><li><a href="academics.html">Academics</a></li><li><a href="admission.html">Admission</a></li></ul></div>
+      <div><h4>Important Links</h4><ul><li><a href="facilities.html">Facilities</a></li><li><a href="events.html">Events</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Contact Details</h4><p><i class="fas fa-map-marker-alt"></i>Saraswati Vihar,Patel Nagar,Lucknow</p><p><i class="fas fa-phone"></i> +91 98765 43210</p><p><i class="fas fa-envelope"></i> info@mamtaschool.edu</p></div>
+      <div><h4>Newsletter</h4><form id="newsletterForm"><input type="email" placeholder="Your Email" required><button type="submit" class="btn btn-primary">Subscribe</button></form></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 Mamta Saraswati Balika Vidya Mandir. All Rights Reserved.</p>
+    <p>Designed by DPS Techonologies</p></div>
+  </footer>
 
-                <img src="images/gallery1.jpg" alt="Annual Function">
-                <img src="images/gallery2.jpg" alt="Sports Day">
-                <img src="images/gallery3.jpg" alt="Science Exhibition">
-                <img src="images/gallery4.jpg" alt="Classroom Activity">
-                <img src="images/gallery5.jpg" alt="Cultural Program">
-                <img src="images/gallery6.jpg" alt="Computer Lab">
-                <img src="images/gallery7.jpg" alt="Prize Distribution">
-                <img src="images/gallery8.jpg" alt="School Event">
+  <button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
 
-            </div>
+  <script>
+    // Gallery Data - Images from Unsplash
+    const galleryData = [
+      { src: 'assets/images/school1.jpg', category: 'campus', caption: 'School Campus Overview' },
+      { src: 'assets/images/school2.jpg', category: 'classrooms', caption: 'Modern Classroom' },
+      { src: 'assets/images/school3.jpg', category: 'campus', caption: 'School Building' },
+      { src: 'assets/images/school4.jpg', category: 'events', caption: 'Annual Day Celebration' },
+      { src: 'assets/images/school5.jpg', category: 'activities', caption: 'Sports Day' },
+      { src: 'assets/images/school6.jpg', category: 'classrooms', caption: 'Science Lab' },
+      { src: 'assets/images/school.jpg', category: 'events', caption: 'Cultural Fest' },
+      { src: 'assets/images/hero1.jpg', category: 'activities', caption: 'Art & Craft Session' },
+      { src: 'assets/images/school7.jpg', category: 'campus', caption: 'Library' },
+      /*{ src: 'https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=600&h=500&fit=crop&auto=format', category: 'classrooms', caption: 'Computer Lab' },
+      { src: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&h=400&fit=crop&auto=format', category: 'events', caption: 'Graduation Ceremony' },
+      { src: 'https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&h=300&fit=crop&auto=format', category: 'activities', caption: 'Music Class' } */
+    ];
 
-        </div>
-    </section>
+    let currentFilter = 'all';
 
-    <!-- Event Highlights -->
-    <section>
-        <div class="container">
+    // Render Gallery
+    function renderGallery(filter = 'all') {
+      const grid = document.getElementById('galleryGrid');
+      grid.innerHTML = '';
+      
+      const filtered = filter === 'all' ? galleryData : galleryData.filter(item => item.category === filter);
+      
+      filtered.forEach((item, index) => {
+        const div = document.createElement('div');
+        div.className = 'gallery-item';
+        div.setAttribute('data-category', item.category);
+        div.innerHTML = `
+          <img src="${item.src}" alt="${item.caption}" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="fas fa-search-plus"></i>
+            <p>${item.caption}</p>
+          </div>
+        `;
+        // Open lightbox on click
+        div.addEventListener('click', () => openLightbox(item.src, item.caption));
+        grid.appendChild(div);
+      });
+    }
 
-            <h2>Event Highlights</h2>
+    // Lightbox Functions
+    function openLightbox(src, caption) {
+      const lightbox = document.getElementById('lightbox');
+      const img = document.getElementById('lightboxImg');
+      const cap = document.getElementById('lightboxCaption');
+      lightbox.style.display = 'block';
+      img.src = src;
+      cap.textContent = caption;
+      document.body.style.overflow = 'hidden';
+    }
 
-            <div class="academic-grid">
+    function closeLightbox() {
+      document.getElementById('lightbox').style.display = 'none';
+      document.body.style.overflow = 'auto';
+    }
 
-                <div class="academic-box">
-                    <h3>🎭 Cultural Programs</h3>
-                    <p>
-                        Students actively participate in dance, music,
-                        drama, and cultural celebrations throughout the year.
-                    </p>
-                </div>
+    // Event Listeners for Lightbox
+    document.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
+    document.getElementById('lightbox').addEventListener('click', function(e) {
+      if (e.target === this) closeLightbox();
+    });
 
-                <div class="academic-box">
-                    <h3>🏆 Annual Sports Day</h3>
-                    <p>
-                        Encouraging teamwork, discipline, fitness,
-                        and sportsmanship among students.
-                    </p>
-                </div>
+    // Filter Buttons
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        currentFilter = this.dataset.filter;
+        renderGallery(currentFilter);
+      });
+    });
 
-                <div class="academic-box">
-                    <h3>🔬 Science Exhibitions</h3>
-                    <p>
-                        Innovative projects and experiments showcasing
-                        students' creativity and scientific thinking.
-                    </p>
-                </div>
+    // Initial Render
+    renderGallery('all');
+  </script>
 
-                <div class="academic-box">
-                    <h3>🎓 Award Ceremonies</h3>
-                    <p>
-                        Celebrating academic excellence and outstanding
-                        achievements of our students.
-                    </p>
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <p>
-            © 2026 Mamta Saraswati Balika Vidya Mandir | All Rights Reserved
-        </p>
-    </footer>
-
-    <script src="js/script.js"></script>
-
+  <script src="js/script.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/animation.js"></script>
 </body>
+</html>

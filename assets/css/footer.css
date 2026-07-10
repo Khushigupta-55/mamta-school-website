@@ -1,0 +1,311 @@
+/* ============================================
+   Footer Styles
+   ============================================ */
+
+/* ============================================
+   Footer Base
+   ============================================ */
+.footer {
+  background: #0a1a2b;
+  color: rgba(255, 255, 255, 0.8);
+  padding: 3.5rem 0 1.5rem 0;
+  margin-top: 0;
+}
+
+.footer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer .grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.5rem;
+  margin-bottom: 2.5rem;
+}
+
+/* ============================================
+   Footer Headings
+   ============================================ */
+.footer h4 {
+  color: var(--white);
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  position: relative;
+  padding-bottom: 0.8rem;
+}
+
+.footer h4::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+/* ============================================
+   Footer Links
+   ============================================ */
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer ul li {
+  margin-bottom: 0.6rem;
+}
+
+.footer ul a {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+  display: inline-block;
+}
+
+.footer ul a:hover {
+  color: var(--accent);
+  padding-left: 5px;
+}
+
+/* ============================================
+   Footer Contact Details
+   ============================================ */
+.footer p {
+  margin-bottom: 0.7rem;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.7);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+}
+
+.footer p i {
+  color: var(--accent);
+  font-size: 1.1rem;
+  width: 20px;
+  margin-top: 0.2rem;
+  flex-shrink: 0;
+}
+
+/* ============================================
+   Newsletter Form
+   ============================================ */
+.footer form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.footer form input[type="email"] {
+  padding: 0.7rem 1rem;
+  border: none;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--white);
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.footer form input[type="email"]::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.footer form input[type="email"]:focus {
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+.footer form .btn {
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 50px;
+  background: var(--accent);
+  color: var(--white);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+  width: 100%;
+}
+
+.footer form .btn:hover {
+  background: var(--secondary);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(66, 165, 245, 0.3);
+}
+
+/* ============================================
+   Footer Bottom - Copyright
+   ============================================ */
+.footer-bottom {
+  text-align: center;
+  padding-top: 2rem;
+  margin-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.footer-bottom a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+/* ============================================
+   Social Icons in Footer
+   ============================================ */
+.footer .social-icons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer .social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.7);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.footer .social-icons a:hover {
+  background: var(--accent);
+  color: var(--white);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(66, 165, 245, 0.3);
+}
+
+/* ============================================
+   Responsive Footer
+   ============================================ */
+@media screen and (max-width: 1024px) {
+  .footer .grid-4 {
+    gap: 2rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .footer {
+    padding: 2.5rem 0 1.5rem 0;
+  }
+
+  .footer .grid-4 {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .footer h4 {
+    font-size: 1.1rem;
+  }
+
+  .footer h4::after {
+    width: 30px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .footer {
+    padding: 2rem 0 1rem 0;
+  }
+
+  .footer .grid-4 {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+
+  .footer h4 {
+    font-size: 1rem;
+  }
+
+  .footer ul a,
+  .footer p {
+    font-size: 0.9rem;
+  }
+
+  .footer form input[type="email"] {
+    padding: 0.6rem 0.9rem;
+    font-size: 0.9rem;
+  }
+
+  .footer form .btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+  }
+
+  .footer-bottom {
+    font-size: 0.8rem;
+    padding-top: 1.5rem;
+    margin-top: 1.5rem;
+  }
+}
+
+/* ============================================
+   Dark Mode Support (If needed)
+   ============================================ */
+@media (prefers-color-scheme: dark) {
+  .footer {
+    background: #0a0f1a;
+  }
+
+  .footer h4 {
+    color: #ffffff;
+  }
+
+  .footer ul a {
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  .footer ul a:hover {
+    color: var(--accent);
+  }
+
+  .footer p {
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  .footer form input[type="email"] {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--white);
+  }
+
+  .footer form input[type="email"]:focus {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  .footer-bottom {
+    border-top-color: rgba(255, 255, 255, 0.05);
+  }
+}
+
+/* ============================================
+   Print Styles
+   ============================================ */
+@media print {
+  .footer {
+    display: none !important;
+  }
+}
