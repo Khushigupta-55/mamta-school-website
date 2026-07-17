@@ -74,9 +74,15 @@
   }
 
   .principal-img img {
-    width: 180px;
+    /* width: 180px;
     height: 180px;
-    margin: 0 auto;
+    margin: 0 auto; */
+    width: 250px;
+    height: 320px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 12px;
+
   }
 
   .academic-card {
@@ -293,8 +299,13 @@
   }
 
   .principal-img img {
-    width: 150px;
-    height: 150px;
+    /* width: 180px;
+    height: 180px; */
+    width: 260px;
+    height: 320px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 12px;
   }
 
   .principal-text p {
@@ -416,7 +427,9 @@
 
   /* Page Banner */
   .page-banner {
-    padding: 60px 0 !important;
+    /* padding: 60px 0 !important; */
+    margin-top: 50px ;      /* Navbar ke hisab se adjust karo */
+    padding: 110px 0px 40px 0px;
   }
 
   .page-banner h1 {
@@ -514,8 +527,13 @@
   }
 
   .principal-img img {
-    width: 120px;
-    height: 120px;
+    /* width: 120px;
+    height: 120px; */
+    width: 230px;
+    height: 300px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 12px;
   }
 
   .facility-card {

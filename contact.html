@@ -19,7 +19,8 @@
       <div class="logo">
           <a href="index.html">
              <img src="assets/images/logo.jpeg" alt="School Logo" height="10px" width="20px">
-             <span>Mamta Saraswati Balika Vidya Mandir</span>
+             <span>Mamta Saraswati Balika 
+              <br>Vidya Mandir</span>
          </a>
       </div>
       <nav class="nav-menu" id="navMenu">
@@ -85,22 +86,23 @@
         <div>
           <span class="section-tag">Get in Touch</span>
           <h2>Send Us a Message</h2>
-          <form id="contactForm" class="contact-form">
+          <!-- <form id="contactForm" class="contact-form"> -->
+          <form id="contactForm" action="contact.php" method="POST" class="contact-form">
             <div>
               <label for="name">Full Name *</label>
-              <input type="text" id="name" placeholder="Enter your full name" required>
+              <input type="text" id="name" name="name" placeholder="Enter your full name" required>
             </div>
             <div>
               <label for="email">Email Address *</label>
-              <input type="email" id="email" placeholder="Enter your email" required>
+              <input type="email" id="email"  name="email" placeholder="Enter your email" required>
             </div>
             <div>
               <label for="subject">Subject *</label>
-              <input type="text" id="subject" placeholder="Enter subject" required>
+              <input type="text" id="subject" name="subject" placeholder="Enter subject" required>
             </div>
             <div>
               <label for="message">Message *</label>
-              <textarea id="message" rows="5" placeholder="Write your message" required></textarea>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
             </div>
             <button type="submit" class="btn btn-primary">Send Message</button>
           </form>
